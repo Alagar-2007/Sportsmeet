@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sports Meet Login</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #eaf2f8;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 95%;
+            padding: 9px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #1769aa;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Sports Meet - Login</h2>
+
+    <form action="LoginServlet" method="post">
+
+        Username:
+        <input type="text" name="username" required>
+
+        Password:
+        <input type="password" name="password" required>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p>New user? <a href="signup.html">Sign Up</a></p>
+
+</div>
+
+</body>
+</html>
